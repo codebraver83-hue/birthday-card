@@ -1,0 +1,42 @@
+#outside{
+    z-index:1; 
+    width:100%;
+    height:100%;
+    position:absolute;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+    font-family:"Brush Script MT", "Lucida Handwriting", "Apple Chancery", cursive;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdR4yO-j6SEXsk34T_Z1DxvlM-A4D-9lmVJoUAbL-iY_tvXBLFmCzdTigpLTBXJXT4_XY&usqp=CAU);
+    background-size: cover;
+    color:#C8A2C8;
+    transition: 2s;
+    transform-origin: 0;
+
+}
+
+#inside{
+    width:100%;
+    height:100%;
+    position:absolute;
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    font-size: 40px;
+    font-family:"Brush Script MT", "Lucida Handwriting", "Apple Chancery", cursive;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdR4yO-j6SEXsk34T_Z1DxvlM-A4D-9lmVJoUAbL-iY_tvXBLFmCzdTigpLTBXJXT4_XY&usqp=CAU);
+    background-size: cover;
+    color:#C8A2C8;
+    z-index:0;
+
+}
+
+.open_the_card{
+    transform:rotateY(180deg);
+}
+
+button{
+    position: relative;
+    bottom:120px;
+    background:#C8A2C8;
+}
